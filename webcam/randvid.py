@@ -8,7 +8,7 @@ cap = cv.VideoCapture(0)
 # Turn off auto exposure
 success = cap.set(cv.CAP_PROP_AUTO_EXPOSURE, 0)
 warm_up_time = 5  # seconds
-collection_time = 30  # seconds
+collection_time = 300  # 5 minutes 
 frames = []
 timestamps = []
 start_time = time.time()
@@ -75,5 +75,6 @@ print("Different consecutive frames:", different_frames)
 print("Duplicate percentage:",
       identical_frames / (len(frames) - 1) * 100)
 intervals = np.diff(timestamps)
-np.save("result/webcam_frames.npy", np.array(frames))
+np.save("webcam/result/webcam_frames.npy", np.array(frames))
+print("webcam_frames.npy successfully saved")
 # frames = np.load("result/webcam_frames.npy")

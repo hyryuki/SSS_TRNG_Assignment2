@@ -2,9 +2,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Results from 1 frame
-frames = np.load("result/webcam_frames.npy")
-frame = frames[-1]
-
 # Mean and std
 for i, color in enumerate(["Blue", "Green", "Red"]):
     channel = frame[:, :, i]

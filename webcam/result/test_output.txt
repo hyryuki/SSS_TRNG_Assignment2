@@ -1,0 +1,481 @@
+"""
+=============================================
+FRAME: 1127/1130
+=============================================
+
+=============================================
+ITERATION 1/8
+=============================================
+Current coordinates (x, y): (408, 128)
+Current pixel BGR:          B=196, G=212, R=232
+
+Previous pixel (B1,G1,R1):  213, 231, 247
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              0
+Byte so far:                0
+
+Next coordinates (x, y):    (212, 452)
+
+=============================================
+ITERATION 2/8
+=============================================
+Current coordinates (x, y): (212, 452)
+Current pixel BGR:          B=235, G=235, R=235
+
+Previous pixel (B1,G1,R1):  196, 212, 232
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              0
+Byte so far:                00
+
+Next coordinates (x, y):    (95, 255)
+
+=============================================
+ITERATION 3/8
+=============================================
+Current coordinates (x, y): (95, 255)
+Current pixel BGR:          B=213, G=231, R=245
+
+Previous pixel (B1,G1,R1):  235, 235, 235
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              1
+Byte so far:                001
+
+Next coordinates (x, y):    (184, 106)
+
+=============================================
+ITERATION 4/8
+=============================================
+Current coordinates (x, y): (184, 106)
+Current pixel BGR:          B=199, G=220, R=242
+
+Previous pixel (B1,G1,R1):  213, 231, 245
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              1
+Byte so far:                0011
+
+Next coordinates (x, y):    (406, 333)
+
+=============================================
+ITERATION 5/8
+=============================================
+Current coordinates (x, y): (406, 333)
+Current pixel BGR:          B=206, G=222, R=241
+
+Previous pixel (B1,G1,R1):  199, 220, 242
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              1
+Byte so far:                00111
+
+Next coordinates (x, y):    (355, 99)
+
+=============================================
+ITERATION 6/8
+=============================================
+Current coordinates (x, y): (355, 99)
+Current pixel BGR:          B=199, G=216, R=236
+
+Previous pixel (B1,G1,R1):  206, 222, 241
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              1
+Byte so far:                001111
+
+Next coordinates (x, y):    (459, 212)
+
+=============================================
+ITERATION 7/8
+=============================================
+Current coordinates (x, y): (459, 212)
+Current pixel BGR:          B=198, G=212, R=232
+
+Previous pixel (B1,G1,R1):  199, 216, 236
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              0
+Byte so far:                0011110
+
+Next coordinates (x, y):    (176, 258)
+
+=============================================
+ITERATION 8/8
+=============================================
+Current coordinates (x, y): (176, 258)
+Current pixel BGR:          B=213, G=231, R=247
+
+Previous pixel (B1,G1,R1):  198, 212, 232
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              0
+Byte so far:                00111100
+Last iteration reached: i = 7
+Updated (B2,G2,R2):   213, 231, 247
+
+Byte completed!
+Final byte:                 00111100
+Byte length:                8
+
+=============================================
+FRAME: 1128/1130
+=============================================
+
+=============================================
+ITERATION 1/8
+=============================================
+Current coordinates (x, y): (408, 128)
+Current pixel BGR:          B=197, G=213, R=233
+
+Previous pixel (B1,G1,R1):  213, 231, 247
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              1
+Byte so far:                1
+
+Next coordinates (x, y):    (197, 469)
+
+=============================================
+ITERATION 2/8
+=============================================
+Current coordinates (x, y): (197, 469)
+Current pixel BGR:          B=235, G=235, R=235
+
+Previous pixel (B1,G1,R1):  197, 213, 233
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              1
+Byte so far:                11
+
+Next coordinates (x, y):    (350, 30)
+
+=============================================
+ITERATION 3/8
+=============================================
+Current coordinates (x, y): (350, 30)
+Current pixel BGR:          B=197, G=213, R=236
+
+Previous pixel (B1,G1,R1):  235, 235, 235
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              0
+Byte so far:                110
+
+Next coordinates (x, y):    (107, 11)
+
+=============================================
+ITERATION 4/8
+=============================================
+Current coordinates (x, y): (107, 11)
+Current pixel BGR:          B=197, G=220, R=243
+
+Previous pixel (B1,G1,R1):  197, 213, 236
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              1
+Byte so far:                1101
+
+Next coordinates (x, y):    (471, 126)
+
+=============================================
+ITERATION 5/8
+=============================================
+Current coordinates (x, y): (471, 126)
+Current pixel BGR:          B=190, G=205, R=228
+
+Previous pixel (B1,G1,R1):  197, 220, 243
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              0
+Byte so far:                11010
+
+Next coordinates (x, y):    (515, 128)
+
+=============================================
+ITERATION 6/8
+=============================================
+Current coordinates (x, y): (515, 128)
+Current pixel BGR:          B=186, G=202, R=222
+
+Previous pixel (B1,G1,R1):  190, 205, 228
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              0
+Byte so far:                110100
+
+Next coordinates (x, y):    (154, 394)
+
+=============================================
+ITERATION 7/8
+=============================================
+Current coordinates (x, y): (154, 394)
+Current pixel BGR:          B=235, G=235, R=235
+
+Previous pixel (B1,G1,R1):  186, 202, 222
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              0
+Byte so far:                1101000
+
+Next coordinates (x, y):    (369, 209)
+
+=============================================
+ITERATION 8/8
+=============================================
+Current coordinates (x, y): (369, 209)
+Current pixel BGR:          B=206, G=222, R=241
+
+Previous pixel (B1,G1,R1):  235, 235, 235
+Previous pixel (B2,G2,R2):    213, 231, 247
+
+Generated bit:              1
+Byte so far:                11010001
+Last iteration reached: i = 7
+Updated (B2,G2,R2):   206, 222, 241
+
+Byte completed!
+Final byte:                 11010001
+Byte length:                8
+
+=============================================
+FRAME: 1129/1130
+=============================================
+
+=============================================
+ITERATION 1/8
+=============================================
+Current coordinates (x, y): (408, 128)
+Current pixel BGR:          B=197, G=213, R=233
+
+Previous pixel (B1,G1,R1):  206, 222, 241
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              1
+Byte so far:                1
+
+Next coordinates (x, y):    (197, 469)
+
+=============================================
+ITERATION 2/8
+=============================================
+Current coordinates (x, y): (197, 469)
+Current pixel BGR:          B=235, G=235, R=235
+
+Previous pixel (B1,G1,R1):  197, 213, 233
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              1
+Byte so far:                11
+
+Next coordinates (x, y):    (350, 30)
+
+=============================================
+ITERATION 3/8
+=============================================
+Current coordinates (x, y): (350, 30)
+Current pixel BGR:          B=197, G=213, R=236
+
+Previous pixel (B1,G1,R1):  235, 235, 235
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              0
+Byte so far:                110
+
+Next coordinates (x, y):    (107, 11)
+
+=============================================
+ITERATION 4/8
+=============================================
+Current coordinates (x, y): (107, 11)
+Current pixel BGR:          B=197, G=220, R=243
+
+Previous pixel (B1,G1,R1):  197, 213, 236
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              1
+Byte so far:                1101
+
+Next coordinates (x, y):    (471, 126)
+
+=============================================
+ITERATION 5/8
+=============================================
+Current coordinates (x, y): (471, 126)
+Current pixel BGR:          B=190, G=205, R=228
+
+Previous pixel (B1,G1,R1):  197, 220, 243
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              0
+Byte so far:                11010
+
+Next coordinates (x, y):    (515, 128)
+
+=============================================
+ITERATION 6/8
+=============================================
+Current coordinates (x, y): (515, 128)
+Current pixel BGR:          B=186, G=202, R=222
+
+Previous pixel (B1,G1,R1):  190, 205, 228
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              0
+Byte so far:                110100
+
+Next coordinates (x, y):    (154, 394)
+
+=============================================
+ITERATION 7/8
+=============================================
+Current coordinates (x, y): (154, 394)
+Current pixel BGR:          B=235, G=235, R=235
+
+Previous pixel (B1,G1,R1):  186, 202, 222
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              0
+Byte so far:                1101000
+
+Next coordinates (x, y):    (369, 209)
+
+=============================================
+ITERATION 8/8
+=============================================
+Current coordinates (x, y): (369, 209)
+Current pixel BGR:          B=206, G=222, R=241
+
+Previous pixel (B1,G1,R1):  235, 235, 235
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              1
+Byte so far:                11010001
+Last iteration reached: i = 7
+Updated (B2,G2,R2):   206, 222, 241
+
+Byte completed!
+Final byte:                 11010001
+Byte length:                8
+
+=============================================
+FRAME: 1130/1130
+=============================================
+
+=============================================
+ITERATION 1/8
+=============================================
+Current coordinates (x, y): (309, 349)
+Current pixel BGR:          B=213, G=230, R=246
+
+Previous pixel (B1,G1,R1):  206, 222, 241
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              1
+Byte so far:                1
+
+Next coordinates (x, y):    (523, 152)
+
+=============================================
+ITERATION 2/8
+=============================================
+Current coordinates (x, y): (523, 152)
+Current pixel BGR:          B=184, G=200, R=220
+
+Previous pixel (B1,G1,R1):  213, 230, 246
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              0
+Byte so far:                10
+
+Next coordinates (x, y):    (32, 240)
+
+=============================================
+ITERATION 3/8
+=============================================
+Current coordinates (x, y): (32, 240)
+Current pixel BGR:          B=213, G=234, R=248
+
+Previous pixel (B1,G1,R1):  184, 200, 220
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              0
+Byte so far:                100
+
+Next coordinates (x, y):    (282, 325)
+
+=============================================
+ITERATION 4/8
+=============================================
+Current coordinates (x, y): (282, 325)
+Current pixel BGR:          B=211, G=228, R=244
+
+Previous pixel (B1,G1,R1):  213, 234, 248
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              1
+Byte so far:                1001
+
+Next coordinates (x, y):    (321, 118)
+
+=============================================
+ITERATION 5/8
+=============================================
+Current coordinates (x, y): (321, 118)
+Current pixel BGR:          B=200, G=218, R=238
+
+Previous pixel (B1,G1,R1):  211, 228, 244
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              0
+Byte so far:                10010
+
+Next coordinates (x, y):    (348, 174)
+
+=============================================
+ITERATION 6/8
+=============================================
+Current coordinates (x, y): (348, 174)
+Current pixel BGR:          B=202, G=218, R=238
+
+Previous pixel (B1,G1,R1):  200, 218, 238
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              1
+Byte so far:                100101
+
+Next coordinates (x, y):    (596, 388)
+
+=============================================
+ITERATION 7/8
+=============================================
+Current coordinates (x, y): (596, 388)
+Current pixel BGR:          B=194, G=206, R=223
+
+Previous pixel (B1,G1,R1):  202, 218, 238
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              0
+Byte so far:                1001010
+
+Next coordinates (x, y):    (506, 390)
+
+=============================================
+ITERATION 8/8
+=============================================
+Current coordinates (x, y): (506, 390)
+Current pixel BGR:          B=235, G=235, R=235
+
+Previous pixel (B1,G1,R1):  194, 206, 223
+Previous pixel (B2,G2,R2):    206, 222, 241
+
+Generated bit:              1
+Byte so far:                10010101
+Last iteration reached: i = 7
+Updated (B2,G2,R2):   235, 235, 235
+
+Byte completed!
+Final byte:                 10010101
+Byte length:                8
+"""
