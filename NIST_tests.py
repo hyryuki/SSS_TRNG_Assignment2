@@ -1,5 +1,6 @@
 from Entropy_calculation import quantize
 import csv
+import math
 
 
 interval_files = ["keyboard_intervals_type_notepad.csv", "keyboard_intervals_type_racer.csv", 
@@ -13,7 +14,40 @@ def extract_lsb(quantized_intervals):
 
     return bits
 
-#def monobit(bits):
+def monobit(bits):
+    n = len(bits)
+    s_n = 0
+
+    for bit in bits:
+        x_i = 2 * bit - 1
+        s_n += x_i
+
+    s_obs = abs(s_n) / math.sqrt(n)
+
+    p_value = math.erfc(s_obs / math.sqrt(2))
+
+    return p_value
+
+def runs_test(bits):
+    n = len(bits)
+    pi = sum(bits) / n
+
+    #prerequisite test
+    tau = 2 / math.sqrt(n)
+    if (abs(pi - 0.5) >= tau):
+        print("Runs test not applicable: prerequisite failed")
+        return 0.0
+    else:
+        v_n = 0
+        x_prev = None
+        for bit in bits:
+            if bit != x_prev:
+                x_prev = bit
+                v_n += 1
+
+    p_value = math.erfc(abs(v_n - 2*n*pi*(1-pi)) / (2 * math.sqrt(2*n) * pi * (1-pi)))
+
+    return p_value
 
 
 def main():
@@ -30,7 +64,11 @@ def main():
         bits = extract_lsb(quantized_intervals)
 
         print(f"{file_path} - Number of bits: {len(bits)}")
-        print(bits)
+        p_value_mono = monobit(bits)
+        print(f"P value of Monobit test is: {p_value_mono}")
+
+        p_value_runs = runs_test(bits)
+        print(f"P value of Runs test is: {p_value_runs}")
 
 if __name__ == "__main__":
     main()
