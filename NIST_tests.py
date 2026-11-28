@@ -1,6 +1,7 @@
 from Entropy_calculation import quantize
 import csv
 import math
+from scipy.special import gammaincc
 
 
 interval_files = ["keyboard_intervals_type_notepad.csv", "keyboard_intervals_type_racer.csv", 
@@ -25,6 +26,28 @@ def monobit(bits):
     s_obs = abs(s_n) / math.sqrt(n)
 
     p_value = math.erfc(s_obs / math.sqrt(2))
+
+    return p_value
+
+def frequency_block(bits, block_size):
+    M = block_size
+    n = len(bits)
+
+    N = n // M
+
+    chi_squared_sum = 0
+
+    for i in range(N):
+        block = bits[i*M:(i+1)*M]
+
+        proportion_of_ones = sum(block) / len(block)
+        squared_deviation = (proportion_of_ones - 0.5) ** 2
+
+        chi_squared_sum += squared_deviation
+
+    chi_sqaured_obs = 4 * M * chi_squared_sum
+
+    p_value = gammaincc(N / 2, chi_sqaured_obs / 2)
 
     return p_value
 
@@ -69,6 +92,13 @@ def main():
 
         p_value_runs = runs_test(bits)
         print(f"P value of Runs test is: {p_value_runs}")
+
+        if file_path == "keyboard_intervals_type_holding_key.csv":
+            block = 128
+        else:
+            block = 32
+        p_value_block = frequency_block(bits, block)
+        print(f"P value of Frequency Test within a Block is: {p_value_block}")
 
 if __name__ == "__main__":
     main()
