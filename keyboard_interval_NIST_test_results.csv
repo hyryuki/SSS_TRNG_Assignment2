@@ -1,0 +1,5 @@
+Experiment,Frequency (Monobit) Test P-value,Frequency Test within a Block P-value,Runs Test P-value,Number of bits
+keyboard_intervals_type_notepad.csv,0.0402356268160887,0.9401807960366726,0.3237103871472145,1717
+keyboard_intervals_type_racer.csv,0.000593029355761715,0.0012381737786400632,0.2537889348347331,2116
+keyboard_intervals_type_gaming.csv,0.8497750223240732,0.3916829105203909,0.15492342753198016,446
+keyboard_intervals_type_holding_key.csv,0.35848158128766044,0.630196220692037,0.9073120852882567,9184

@@ -74,6 +74,9 @@ def runs_test(bits):
 
 
 def main():
+
+    test_results = []
+
     for file_path in interval_files:
 
         intervals = []
@@ -86,19 +89,28 @@ def main():
         quantized_intervals = quantize(intervals, 0.1)
         bits = extract_lsb(quantized_intervals)
 
-        print(f"{file_path} - Number of bits: {len(bits)}")
         p_value_mono = monobit(bits)
-        print(f"P value of Monobit test is: {p_value_mono}")
-
-        p_value_runs = runs_test(bits)
-        print(f"P value of Runs test is: {p_value_runs}")
 
         if file_path == "keyboard_intervals_type_holding_key.csv":
             block = 128
         else:
             block = 32
         p_value_block = frequency_block(bits, block)
-        print(f"P value of Frequency Test within a Block is: {p_value_block}")
+
+        p_value_runs = runs_test(bits)
+
+        test_results.append({
+            "Experiment": file_path,
+            "Frequency (Monobit) Test P-value": p_value_mono,
+            "Frequency Test within a Block P-value": p_value_block,
+            "Runs Test P-value": p_value_runs,
+            "Number of bits": len(bits),
+        })
+        
+    with open("keyboard_interval_NIST_test_results.csv", "w", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=test_results[0].keys())
+        writer.writeheader()
+        writer.writerows(test_results)
 
 if __name__ == "__main__":
     main()
