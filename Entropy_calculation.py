@@ -3,6 +3,26 @@ import math
 from collections import Counter
 from scipy.stats import entropy
 
+def extract_lsb(quantized_intervals):
+    bits = []
+
+    for q_interval in quantized_intervals:
+        bits.append(q_interval &1)
+
+    return bits
+
+def calculate_identical_pairs(bits):
+    if len(bits) < 2:
+        return 0.0
+
+    identical = 0
+
+    for i in range(len(bits) - 1):
+        if bits[i] == bits[i + 1]:
+            identical += 1
+
+    return identical / (len(bits) - 1) * 100
+
 def quantize(intervals, resolution):
     quantized_intervals = []
 
@@ -63,13 +83,23 @@ def main():
             shannon_entropy = calculate_shannon_entropy(probabilities)
             min_entropy = calculate_min_entropy(probabilities)
 
+            bits = extract_lsb(quantized_intervals)
+            binary_probabilities = calculate_probabilities(bits)
+
+            binary_shannon = calculate_shannon_entropy(binary_probabilities)
+            binary_min_entropy = calculate_min_entropy(binary_probabilities)
+            identical_pairs = calculate_identical_pairs(bits)
+
             test_results.append({
                 "Experiment": file.name,
                 "Resolution in ms": res,
                 "Shannon entropy": shannon_entropy,
                 "Min-entropy": min_entropy,
                 "Number of intervals": len(quantized_intervals),
-                "Number of unique intervals": len(set(quantized_intervals))
+                "Number of unique intervals": len(set(quantized_intervals)),
+                "Binary Shannon entropy": binary_shannon,
+                "Binary min-entropy": binary_min_entropy,
+                "Identical adjacent pairs (%)": identical_pairs
             })
 
     with open("keyboard_interval_test_results_gaming_long.csv", "w", newline="") as file:
