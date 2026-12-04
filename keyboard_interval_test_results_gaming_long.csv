@@ -1,0 +1,6 @@
+Experiment,Resolution in ms,Shannon entropy,Min-entropy,Number of intervals,Number of unique intervals
+keyboard_intervals_type_gamin_long.csv,100,4.293798685496115,2.8269127684484046,2228,76
+keyboard_intervals_type_gamin_long.csv,10,7.416796806774146,5.566944665662394,2228,328
+keyboard_intervals_type_gamin_long.csv,1,9.95633854554564,7.951608515897719,2228,1195
+keyboard_intervals_type_gamin_long.csv,0.1,10.893473687873282,9.121533517340032,2228,1985
+keyboard_intervals_type_gamin_long.csv,0.01,11.095501201361577,10.121533517340032,2228,2199

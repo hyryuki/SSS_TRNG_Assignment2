@@ -4,8 +4,12 @@ import math
 from scipy.special import gammaincc
 
 
-interval_files = ["keyboard_intervals_type_notepad.csv", "keyboard_intervals_type_racer.csv", 
-                  "keyboard_intervals_type_gaming.csv", "keyboard_intervals_type_holding_key.csv",]
+#interval_files = ["keyboard_intervals_type_notepad.csv", "keyboard_intervals_type_notepad_2.csv", "keyboard_intervals_type_notepad_3.csv", 
+#                    "keyboard_intervals_type_racer.csv", "keyboard_intervals_type_racer_2.csv", "keyboard_intervals_type_racer_3.csv", 
+#                    "keyboard_intervals_type_gaming.csv", "keyboard_intervals_type_gaming_2.csv", "keyboard_intervals_type_gaming_3.csv", 
+#                    "keyboard_intervals_type_holding_key.csv", "keyboard_intervals_type_holding_key_2.csv", "keyboard_intervals_type_holding_key_3.csv",
+#                    ]
+interval_files = ["keyboard_intervals_type_gamin_long.csv"]
 
 def extract_lsb(quantized_intervals):
     bits = []
@@ -76,6 +80,7 @@ def runs_test(bits):
 def main():
 
     test_results = []
+    resolutions = [100, 10, 1, 0.1, 0.01]
 
     for file_path in interval_files:
 
@@ -85,29 +90,31 @@ def main():
             reader = csv.DictReader(csv_file)
             for row in reader:
                 intervals.append(float(row["interval_ms"]))
-                
-        quantized_intervals = quantize(intervals, 0.1)
-        bits = extract_lsb(quantized_intervals)
 
-        p_value_mono = monobit(bits)
+        for res in resolutions:
+            quantized_intervals = quantize(intervals, res)
+            bits = extract_lsb(quantized_intervals)
 
-        if file_path == "keyboard_intervals_type_holding_key.csv":
-            block = 128
-        else:
-            block = 32
-        p_value_block = frequency_block(bits, block)
+            p_value_mono = monobit(bits)
 
-        p_value_runs = runs_test(bits)
+            if "holding_key" in file_path:
+                block = 128
+            else:
+                block = 32
+            p_value_block = frequency_block(bits, block)
 
-        test_results.append({
-            "Experiment": file_path,
-            "Frequency (Monobit) Test P-value": p_value_mono,
-            "Frequency Test within a Block P-value": p_value_block,
-            "Runs Test P-value": p_value_runs,
-            "Number of bits": len(bits),
-        })
+            p_value_runs = runs_test(bits)
+
+            test_results.append({
+                "Experiment": file_path,
+                "Resolution in ms": res,
+                "Frequency (Monobit) Test P-value": p_value_mono,
+                "Frequency Test within a Block P-value": p_value_block,
+                "Runs Test P-value": p_value_runs,
+                "Number of bits": len(bits),
+            })
         
-    with open("keyboard_interval_NIST_test_results.csv", "w", newline="") as file:
+    with open("keyboard_interval_NIST_test_results_gaming_long.csv", "w", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=test_results[0].keys())
         writer.writeheader()
         writer.writerows(test_results)

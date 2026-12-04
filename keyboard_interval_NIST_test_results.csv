@@ -1,5 +1,6 @@
-Experiment,Frequency (Monobit) Test P-value,Frequency Test within a Block P-value,Runs Test P-value,Number of bits
-keyboard_intervals_type_notepad.csv,0.0402356268160887,0.9401807960366726,0.3237103871472145,1717
-keyboard_intervals_type_racer.csv,0.000593029355761715,0.0012381737786400632,0.2537889348347331,2116
-keyboard_intervals_type_gaming.csv,0.8497750223240732,0.3916829105203909,0.15492342753198016,446
-keyboard_intervals_type_holding_key.csv,0.35848158128766044,0.630196220692037,0.9073120852882567,9184
+Experiment,Resolution in ms,Frequency (Monobit) Test P-value,Frequency Test within a Block P-value,Runs Test P-value,Number of bits
+keyboard_intervals_type_gamin_long.csv,100,0.027572856433839374,0.033612576369738245,0.7477809585587045,2228
+keyboard_intervals_type_gamin_long.csv,10,0.28947046104090823,0.8874937483326363,0.8507359504941976,2228
+keyboard_intervals_type_gamin_long.csv,1,0.16203654327278616,0.4646886237418591,0.5820726518751814,2228
+keyboard_intervals_type_gamin_long.csv,0.1,0.037875768550463026,0.06458514752943588,0.16320514614106937,2228
+keyboard_intervals_type_gamin_long.csv,0.01,0.766772278117857,0.3594676248288281,0.3977776812637125,2228

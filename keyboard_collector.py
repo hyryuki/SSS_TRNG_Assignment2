@@ -36,7 +36,7 @@ try:
 
 except KeyboardInterrupt:
 
-    with open("keyboard_intervals_type_gaming.csv", "w", newline="") as file:
+    with open("keyboard_intervals_type_gamin_long.csv", "w", newline="") as file:
         writer = csv.writer(file)
         writer.writerow(["sample", "interval_ms"])
 
